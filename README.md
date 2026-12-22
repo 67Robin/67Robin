@@ -10,9 +10,9 @@
 <a href="https://linkedin.com/in/robinkp"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:kprobin67@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br/><br/>
+<br/>
 
-<a href="#-about">About</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-featured-work">Work</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-tech-stack">Stack</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-security-focus">Security</a>
+<!-- <a href="#-about">About</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-featured-work">Work</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-tech-stack">Stack</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-security-focus">Security</a> -->
 
 </div>
 
@@ -22,7 +22,7 @@
 
 I work across **DevOps, software development and cybersecurity**, based in Kerala, India. I build applications, automate how they ship, and test how they can be attacked.
 
-<table>
+<table align="center">
 <tr>
 <td width="33%" valign="top">
 
@@ -70,7 +70,6 @@ A browser extension with a Django REST backend that analyzes URLs and flags susp
 `JavaScript` `Django` `REST API` `Docker` `Render`
 
 <a href="https://github.com/67Robin/GardX"><b>View repository →</b></a>
-
 </td>
 <td width="50%" valign="top">
 
@@ -81,6 +80,9 @@ A capture-the-flag platform for security training, where participants attack a r
 
 `FastAPI` `PostgreSQL` `React` `Next.js`
 
+<a href="https://github.com/67Robin/GardX"><b>View repository →</b></a>
+
+<a href="https://stellarx.robinkp.win"><b>View Live →</b></a>
 </td>
 </tr>
 <tr>
@@ -92,6 +94,8 @@ A capture-the-flag platform for security training, where participants attack a r
 A Django web application built around a real ordering workflow, with APIs, authentication, database and deployment.
 
 `Python` `Django` `SQL` `REST API` `Railway`
+
+<a href="https://github.com/67Robin/GardX"><b>View repository →</b></a>
 
 </td>
 <td width="50%" valign="top">
@@ -135,7 +139,7 @@ A cross-platform app for biotechnology workflows, built as my BCA final-year pro
 
 ## 🔍 Security Focus
 
-<table>
+<table align="center">
 <tr>
 <td width="25%" align="center" valign="top"><h3>🌐<br/>Web & API</h3>Attack surfaces<br/>Authentication<br/>Authorization</td>
 <td width="25%" align="center" valign="top"><h3>📱<br/>Mobile</h3>Reverse engineering<br/>Secure storage<br/>App hardening</td>
