@@ -80,7 +80,7 @@ A capture-the-flag platform for security training, where participants attack a r
 
 `FastAPI` `PostgreSQL` `React` `Next.js`
 
-<a href="https://github.com/67Robin/GardX"><b>View repository →</b></a>
+<a href="https://github.com/67Robin/Vul_bank"><b>View repository →</b></a>
 
 <a href="https://stellarx.robinkp.win"><b>View Live →</b></a>
 </td>
@@ -95,7 +95,7 @@ A Django web application built around a real ordering workflow, with APIs, authe
 
 `Python` `Django` `SQL` `REST API` `Railway`
 
-<a href="https://github.com/67Robin/GardX"><b>View repository →</b></a>
+<a href="https://github.com/67Robin/kadi-app"><b>View repository →</b></a>
 
 </td>
 <td width="50%" valign="top">
