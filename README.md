@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=700&height=40&lines=DevOps%3A+automate+and+ship.;Software+Development%3A+design+and+build.;Cybersecurity%3A+test+and+defend." alt="DevOps, software development and cybersecurity" />
 
-<br/><br/>
+<br/>
 
 <a href="https://robinkp.win"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/robinkp"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
@@ -154,7 +154,7 @@ A cross-platform app for biotechnology workflows, built as my BCA final-year pro
 
 <div align="center">
 
-`Kubernetes` &nbsp; `API Security` &nbsp; `Security Automation` &nbsp; `Advanced Flutter Security`
+`Kubernetes` &nbsp; `Terraform` &nbsp; `Security Automation`
 
 <br/>
 
