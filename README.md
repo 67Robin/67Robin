@@ -1,18 +1,149 @@
-# 💫 About Me:
-## About<br><br>I’m **Robin KP**, a software engineer focused on building **secure, scalable, and thoughtfully designed software**.<br><br>My work spans **Flutter, full-stack development, backend engineering, and cybersecurity**. I’m particularly interested in the space where software engineering meets security — building systems, understanding their weaknesses, and turning those insights into better engineering decisions.<br><br>**Build. Break. Secure.**
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:312e81&height=230&section=header&text=Robin%20KP&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20DevOps%20%C2%B7%20Cybersecurity&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Robin KP, Software Engineer, DevOps, Cybersecurity" />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/robinkp) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kprobin67@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=700&height=40&lines=I+build+secure%2C+scalable+software.;Full-stack%2C+mobile+and+backend+engineering.;Build+it.+Break+it.+Secure+it." alt="I build secure, scalable software" />
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=flat&logo=digitalOcean&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=flat&logo=reacthookform&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![Three js](https://img.shields.io/badge/threejs-black?style=flat&logo=three.js&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=flat) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat&logo=web3.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=67Robin&theme=transparent&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=67Robin&theme=transparent&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=67Robin&theme=transparent&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<br/><br/>
 
----
-[![](https://komarev.com/ghpvc/?username=67Robin&icon=0&color=1)](https://visitcount.itsvg.in)
+<a href="https://robinkp.win"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/robinkp"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:kprobin67@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br/><br/>
+
+<a href="#-about">About</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-featured-work">Work</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-tech-stack">Stack</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-security">Security</a>
+
+</div>
+
+<br/>
+
+## 👋 About
+
+I'm a **software engineer with a security-first mindset**, based in Kerala, India. I take ideas from architecture to deployment, then examine the same system from an attacker's side.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Engineering
+- Full-stack web applications
+- Backend and REST APIs
+- Cross-platform apps with Flutter
+- Docker and CI/CD with GitHub Actions
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Security
+- Web and API security testing
+- Vulnerability analysis (VAPT)
+- Threat modeling and secure SDLC
+- CTF challenge design
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🚀 Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ GardX
+**Phishing detection platform**
+
+A browser extension with a Django REST backend that analyzes URLs and flags suspicious or fake login pages.
+
+`JavaScript` `Django` `REST API` `Docker` `Render`
+
+<a href="https://github.com/67Robin/GardX"><b>View repository →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🏦 StellarX
+**Vulnerable-by-design banking simulator**
+
+A capture-the-flag platform for security training, where participants attack a realistic banking application.
+
+`FastAPI` `PostgreSQL` `React` `Next.js`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 Kadi
+**Food ordering platform**
+
+A Django web application built around a real ordering workflow, with APIs, authentication, database and deployment.
+
+`Python` `Django` `SQL` `REST API` `Railway`
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 LABSYNC
+**Laboratory management app**
+
+A cross-platform app for biotechnology workflows, built as my BCA final-year project.
+
+`Flutter` `Dart` `Firebase`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,dart,c,cpp,javascript,typescript" alt="Python, Java, Dart, C, C++, JavaScript, TypeScript" />
+
+**Frameworks**
+
+<img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,react,nextjs,flutter" alt="Django, FastAPI, Flask, Node.js, React, Next.js, Flutter" />
+
+**Data and Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,docker,githubactions,nginx,linux,git" alt="PostgreSQL, MongoDB, Firebase, Docker, GitHub Actions, NGINX, Linux, Git" />
+
+</div>
+
+<br/>
+
+## 🔍 Security
+
+<table>
+<tr>
+<td width="25%" align="center" valign="top"><h3>🌐<br/>Web & API</h3>Attack surfaces<br/>Authentication<br/>Authorization</td>
+<td width="25%" align="center" valign="top"><h3>📱<br/>Mobile</h3>Reverse engineering<br/>Secure storage<br/>App hardening</td>
+<td width="25%" align="center" valign="top"><h3>🧠<br/>Architecture</h3>Threat modeling<br/>Secure design<br/>Risk analysis</td>
+<td width="25%" align="center" valign="top"><h3>🧩<br/>CTF</h3>Web · Pwn · Crypto<br/>Forensics · Mobile<br/>Reverse engineering</td>
+</tr>
+</table>
+
+<br/>
+
+## 🌱 Currently Exploring
+
+<div align="center">
+
+`Kubernetes` &nbsp; `API Security` &nbsp; `Security Automation` &nbsp; `Advanced Flutter Security`
+
+<br/>
+
+> **Good software works. Great software is understandable.**<br/>
+> **Secure software survives being attacked.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:312e81&height=120&section=footer" width="100%" alt="" />
+
+</div>
