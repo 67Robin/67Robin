@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:312e81&height=230&section=header&text=Robin%20KP&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20DevOps%20%C2%B7%20Cybersecurity&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Robin KP, Software Engineer, DevOps, Cybersecurity" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:312e81&height=230&section=header&text=Robin%20KP&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=DevOps%20%C2%B7%20Software%20Development%20%C2%B7%20Cybersecurity&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Robin KP, DevOps, Software Development, Cybersecurity" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=700&height=40&lines=I+build+secure%2C+scalable+software.;Full-stack%2C+mobile+and+backend+engineering.;Build+it.+Break+it.+Secure+it." alt="I build secure, scalable software" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=700&height=40&lines=DevOps%3A+automate+and+ship.;Software+Development%3A+design+and+build.;Cybersecurity%3A+test+and+defend." alt="DevOps, software development and cybersecurity" />
 
 <br/><br/>
 
@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-<a href="#-about">About</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-featured-work">Work</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-tech-stack">Stack</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-security">Security</a>
+<a href="#-about">About</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-featured-work">Work</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-tech-stack">Stack</a>&nbsp;&nbsp;•&nbsp;&nbsp;<a href="#-security-focus">Security</a>
 
 </div>
 
@@ -20,22 +20,31 @@
 
 ## 👋 About
 
-I'm a **software engineer with a security-first mindset**, based in Kerala, India. I take ideas from architecture to deployment, then examine the same system from an attacker's side.
+I work across **DevOps, software development and cybersecurity**, based in Kerala, India. I build applications, automate how they ship, and test how they can be attacked.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### ⚙️ Engineering
+### ♾️ DevOps
+- Docker containers
+- CI/CD with GitHub Actions
+- NGINX reverse proxy and load balancing
+- Linux and server troubleshooting
+
+</td>
+<td width="33%" valign="top">
+
+### 💻 Software Development
 - Full-stack web applications
 - Backend and REST APIs
 - Cross-platform apps with Flutter
-- Docker and CI/CD with GitHub Actions
+- Database-backed systems
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🔐 Security
+### 🔐 Cybersecurity
 - Web and API security testing
 - Vulnerability analysis (VAPT)
 - Threat modeling and secure SDLC
@@ -104,23 +113,27 @@ A cross-platform app for biotechnology workflows, built as my BCA final-year pro
 
 <div align="center">
 
-**Languages**
+**DevOps and Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,aws,kubernetes,git" alt="Docker, GitHub Actions, NGINX, Linux, AWS, Kubernetes (learning), Git" />
+
+**Software Development**
 
 <img src="https://skillicons.dev/icons?i=python,java,dart,c,cpp,javascript,typescript" alt="Python, Java, Dart, C, C++, JavaScript, TypeScript" />
 
-**Frameworks**
+<img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,react,nextjs,flutter,postgres,mongodb,firebase" alt="Django, FastAPI, Flask, Node.js, React, Next.js, Flutter, PostgreSQL, MongoDB, Firebase" />
 
-<img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,react,nextjs,flutter" alt="Django, FastAPI, Flask, Node.js, React, Next.js, Flutter" />
+**Cybersecurity**
 
-**Data and Infrastructure**
+<img src="https://skillicons.dev/icons?i=kali,linux,bash" alt="Kali Linux, Linux, Bash" />
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,docker,githubactions,nginx,linux,git" alt="PostgreSQL, MongoDB, Firebase, Docker, GitHub Actions, NGINX, Linux, Git" />
+`VAPT` &nbsp; `Web & API Security` &nbsp; `Threat Modeling` &nbsp; `CTF Design`
 
 </div>
 
 <br/>
 
-## 🔍 Security
+## 🔍 Security Focus
 
 <table>
 <tr>
